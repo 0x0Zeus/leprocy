@@ -6,28 +6,4 @@ page-videos {
   ion-row > div{
     width: 300px;
   }
-
-  .video-title{
-    margin-bottom: 10px;
-    font-weight: 600;
-    font-size: 1.55rem;
-  }
-
-  .play-video{
-    float: right;
-    background: none;
-    & > img{
-      width: 1.8rem;
-    }
-  }
-
-  .video-container{
-    margin-bottom: 30px;
-  }
-
-  .play-container{
-    padding: 8px;
-    font-size: 1.5rem;
-  }
-
 }
